@@ -1,0 +1,13 @@
+plushies:
+  - id: "rowlet-snooze"
+    name: "水水獭"
+    cover: "../conf/images/111.jpg"
+    stage: "打样"
+    stage_notes: "test test test test test"
+    contact:
+      qq: "123456789"
+      vd: "111222333"
+      discord: "mimi.studio"
+    tags: ["水水獭", "挂件"]
+    eta: "待定"
+    last_update: "2026-02-07"
